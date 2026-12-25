@@ -1,0 +1,7 @@
+# Training and Transformers inference. Use a CUDA-enabled PyTorch build.
+numpy>=1.26,<3
+torch>=2.6,<3
+transformers>=4.51,<5
+accelerate>=1.4,<2
+peft>=0.15,<1
+safetensors>=0.5,<1

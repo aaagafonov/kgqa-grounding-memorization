@@ -1,0 +1,4 @@
+-r requirements.txt
+# Optional batched inference backend (Linux + compatible NVIDIA GPU).
+# Install in an environment whose PyTorch/CUDA build matches vLLM.
+vllm>=0.8.5,<0.11
